@@ -1,0 +1,42 @@
+#hero {
+    background-image: url("image/universe.webp");
+    background-size: cover;
+    padding: 10px 0 40px 0;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+body {
+    margin: 0px;
+    color: #82e5ca;
+    text-align: center;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.underline {
+    border-bottom: 2px solid white;
+}
+
+.btn {
+    color: #82e5ca;
+    padding: 6px 12px;
+    font-size: large;
+    border: none;
+    background-color: white;
+    font-weight: 800;
+    font-family: inherit;
+}
+
+#logo {
+    width: 100px;
+    color: whitesmoke;
+    font-size: 20px;
+    font-weight: 800;
+    display: block;
+    margin: 0 auto;
+}
+
+.titulo {
+    margin-top: 10px;
+}
