@@ -1,0 +1,13 @@
+.botao{
+    width: auto;
+    padding-left: 20px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-right: 20px;
+    border-color: lightgray;
+    background-color: white;
+
+    font-size: 16px;
+    font-weight: bolder;
+    border-radius:18px;
+}
