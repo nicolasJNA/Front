@@ -4,6 +4,15 @@ h4 {
     text-shadow: 0px 0px 10px black;
 }
 
+.gift{
+    width: 400px;
+    height: 500px;
+    border: 10px solid white;
+    background-image: url("repository_img/gift2.avif");
+    background-size: cover;
+    margin-bottom: 10px;
+}
+
 .gift-section {
     display: flex;
     flex-direction: column;
@@ -19,7 +28,7 @@ h4 {
 body {
     color: #ffffff;
     font-family: "Happy Monkey", sans-serif;
-    background: #a2d2ff;
+    background:linear-gradient(#a2d2ff,#efb0c9);
     text-align: center;
 }
 
@@ -43,52 +52,22 @@ body {
     margin-bottom: 10px;
 }
 
-.mapScience {
-    width: 400px;
-    height: 500px;
-    border: 10px solid white;
-    background-image: url("repository_img/gift2.avif");
-    background-size: cover;
-    margin-bottom: 10px;
-}
 
-.mapScience:hover {
+#mapScience:hover {
     background-image: url("repository_img/mapScience");
 }
 
-.mostProgramming {
-    width: 400px;
-    height: 500px;
-    border: 10px solid white;
-    background-image: url("repository_img/gift2.avif");
-    background-size: cover;
-}
 
-.mostProgramming:hover {
+#mostProgramming:hover {
     background-image: url("repository_img/mostprogramming.jpg");
 }
 
-.matrix{
-    width: 400px;
-    height: 500px;
-    border: 10px solid white;
-    background-image: url("repository_img/gift2.avif");
-    background-size: cover;
-}
-.matrix:hover{
+#matrix:hover{
     background-image: url("repository_img/choose.avif");
     background-size: 100% 100%;
 }
 
-.javaFt{
-    width: 400px;
-    height: 500px;
-    border: 10px solid white;
-    background-image: url("repository_img/gift2.avif");
-    background-size: cover;
-}
-
-.javaFt:hover{
+#javaFt:hover{
     background-image: url("repository_img/java.jpg");
     background-size: 100% 100%;
 }
@@ -98,4 +77,15 @@ body {
 
 .gift-title {
     margin-bottom: 0px;
+}
+.finish{
+    width: 400px;
+    height: 200px;
+    border: 10px solid white;
+    background-image: url("repository_img/gift2.avif");
+    background-size: cover;
+}
+.finish:hover{
+    background-image: url("repository_img/congrats.gif");
+    background-size: cover;
 }
