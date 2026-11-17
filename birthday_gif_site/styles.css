@@ -4,7 +4,7 @@ h4 {
     text-shadow: 0px 0px 10px black;
 }
 
-.gift-section{
+.gift-section {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -43,20 +43,59 @@ body {
     margin-bottom: 10px;
 }
 
-.mapScience{
+.mapScience {
     width: 400px;
     height: 500px;
     border: 10px solid white;
     background-image: url("repository_img/gift2.avif");
-    background-size:cover;
-
+    background-size: cover;
+    margin-bottom: 10px;
 }
-.mapScience:hover{
+
+.mapScience:hover {
     background-image: url("repository_img/mapScience");
 }
-.gift-description {
-    margin-top: 0px;
+
+.mostProgramming {
+    width: 400px;
+    height: 500px;
+    border: 10px solid white;
+    background-image: url("repository_img/gift2.avif");
+    background-size: cover;
 }
+
+.mostProgramming:hover {
+    background-image: url("repository_img/mostprogramming.jpg");
+}
+
+.matrix{
+    width: 400px;
+    height: 500px;
+    border: 10px solid white;
+    background-image: url("repository_img/gift2.avif");
+    background-size: cover;
+}
+.matrix:hover{
+    background-image: url("repository_img/choose.avif");
+    background-size: 100% 100%;
+}
+
+.javaFt{
+    width: 400px;
+    height: 500px;
+    border: 10px solid white;
+    background-image: url("repository_img/gift2.avif");
+    background-size: cover;
+}
+
+.javaFt:hover{
+    background-image: url("repository_img/java.jpg");
+    background-size: 100% 100%;
+}
+.gift-description {
+    margin: 10 0 10 0;
+}
+
 .gift-title {
     margin-bottom: 0px;
 }
