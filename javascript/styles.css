@@ -1,0 +1,12 @@
+body{
+    text-align: center;
+}
+#increment-b{
+    background-color: darkred;
+    text-align: center;
+    font-weight: 500;
+    color: white;
+    border-radius: 5px;
+    border: 2px solid black;
+    padding: 10px 50px 10px 50px;
+}
